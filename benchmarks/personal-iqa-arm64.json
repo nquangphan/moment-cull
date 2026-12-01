@@ -1,0 +1,62 @@
+{
+  "liqe-realblur": {
+    "model": "liqe",
+    "device": "mps",
+    "calibration": 80,
+    "holdout": 120,
+    "threshold": 1.4369072914123535,
+    "true_blurry": 58,
+    "blurry_count": 60,
+    "false_rejects": 21,
+    "sharp_count": 60,
+    "auc": 0.9761111111111112,
+    "matched_comparisons": 60,
+    "matched_wins": 60,
+    "median_warm_ms": 47.82841698033735
+  },
+  "nima-realblur": {
+    "model": "nima",
+    "device": "cpu",
+    "calibration": 80,
+    "holdout": 120,
+    "threshold": 4.296619836241007,
+    "true_blurry": 15,
+    "blurry_count": 60,
+    "false_rejects": 12,
+    "sharp_count": 60,
+    "auc": 0.5972222222222222,
+    "matched_comparisons": 60,
+    "matched_wins": 36,
+    "median_warm_ms": 106.17116600042209
+  },
+  "topiq-faces": {
+    "model": "topiq",
+    "device": "cpu",
+    "calibration": 7,
+    "holdout": 7,
+    "threshold": 0.43371906876564026,
+    "true_blurry": 6,
+    "blurry_count": 6,
+    "false_rejects": 0,
+    "sharp_count": 1,
+    "auc": 1.0,
+    "matched_comparisons": 6,
+    "matched_wins": 6,
+    "median_warm_ms": 84.77729198057204
+  },
+  "nima-faces": {
+    "model": "nima",
+    "device": "cpu",
+    "calibration": 7,
+    "holdout": 7,
+    "threshold": 5.7154958844184875,
+    "true_blurry": 6,
+    "blurry_count": 6,
+    "false_rejects": 1,
+    "sharp_count": 1,
+    "auc": 0.8333333333333334,
+    "matched_comparisons": 6,
+    "matched_wins": 5,
+    "median_warm_ms": 111.95308301830664
+  }
+}

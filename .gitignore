@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+target/
+artifacts/
+.build/
+.DS_Store
+*.pyc
+
+.playwright-mcp/

@@ -1,0 +1,232 @@
+{
+  "dataset": "provisional public-pair fixture; derivative blur, two adult photos",
+  "system": {
+    "machine": "arm64",
+    "macos": "26.5.2",
+    "hardware": "Mac16,8"
+  },
+  "metrics": {
+    "calibration": {
+      "opencv_global": {
+        "n": 8,
+        "precision": {
+          "value": 1.0,
+          "n": 7,
+          "numerator": 7,
+          "ci95": [
+            0.6456611570247934,
+            1
+          ]
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 7,
+          "numerator": 7,
+          "ci95": [
+            0.6456611570247934,
+            1
+          ]
+        },
+        "false_reject": {
+          "value": 0.0,
+          "n": 1,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.7934567085261071
+          ]
+        },
+        "review": {
+          "value": 0.0,
+          "n": 8,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.3244156195108769
+          ]
+        }
+      },
+      "roi_without_iqa": {
+        "n": 8,
+        "precision": null,
+        "recall": {
+          "value": 0.0,
+          "n": 7,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.35433884297520657
+          ]
+        },
+        "false_reject": {
+          "value": 0.0,
+          "n": 1,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.7934567085261071
+          ]
+        },
+        "review": {
+          "value": 1.0,
+          "n": 8,
+          "numerator": 8,
+          "ci95": [
+            0.6755843804891231,
+            1
+          ]
+        }
+      },
+      "hybrid": {
+        "n": 8,
+        "precision": null,
+        "recall": {
+          "value": 0.0,
+          "n": 7,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.35433884297520657
+          ]
+        },
+        "false_reject": {
+          "value": 0.0,
+          "n": 1,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.7934567085261071
+          ]
+        },
+        "review": {
+          "value": 1.0,
+          "n": 8,
+          "numerator": 8,
+          "ci95": [
+            0.6755843804891231,
+            1
+          ]
+        }
+      }
+    },
+    "holdout": {
+      "opencv_global": {
+        "n": 8,
+        "precision": {
+          "value": 1.0,
+          "n": 7,
+          "numerator": 7,
+          "ci95": [
+            0.6456611570247934,
+            1
+          ]
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 7,
+          "numerator": 7,
+          "ci95": [
+            0.6456611570247934,
+            1
+          ]
+        },
+        "false_reject": {
+          "value": 0.0,
+          "n": 1,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.7934567085261071
+          ]
+        },
+        "review": {
+          "value": 0.0,
+          "n": 8,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.3244156195108769
+          ]
+        }
+      },
+      "roi_without_iqa": {
+        "n": 8,
+        "precision": null,
+        "recall": {
+          "value": 0.0,
+          "n": 7,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.35433884297520657
+          ]
+        },
+        "false_reject": {
+          "value": 0.0,
+          "n": 1,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.7934567085261071
+          ]
+        },
+        "review": {
+          "value": 1.0,
+          "n": 8,
+          "numerator": 8,
+          "ci95": [
+            0.6755843804891231,
+            1
+          ]
+        }
+      },
+      "hybrid": {
+        "n": 8,
+        "precision": null,
+        "recall": {
+          "value": 0.0,
+          "n": 7,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.35433884297520657
+          ]
+        },
+        "false_reject": {
+          "value": 0.0,
+          "n": 1,
+          "numerator": 0,
+          "ci95": [
+            0,
+            0.7934567085261071
+          ]
+        },
+        "review": {
+          "value": 1.0,
+          "n": 8,
+          "numerator": 8,
+          "ci95": [
+            0.6755843804891231,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "global_opencv_calibration_threshold": 860.5973510742188,
+  "hybrid_latency_ms": {
+    "cold": 3647.65,
+    "median_warm": 154.65,
+    "p95_warm": 159.65
+  },
+  "peak_rss_mib": 777.4,
+  "metadata": {
+    "photos": 10000,
+    "moments": 2000,
+    "regroup_ms": {
+      "median": 57.13,
+      "max": 83.88
+    },
+    "keyset_full_walk_ms": 262.99
+  }
+}

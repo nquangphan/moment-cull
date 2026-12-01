@@ -1,0 +1,1 @@
+{"main":{"identifier":"main","description":"Local desktop workspace and engine events","local":true,"windows":["main"],"permissions":["core:event:default"]}}

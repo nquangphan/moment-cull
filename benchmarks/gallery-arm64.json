@@ -1,0 +1,11 @@
+{
+  "platform": "Mac16,8 macOS 26.5.2 arm64",
+  "renderer": "Chromium via Playwright MCP",
+  "fixture": "10,000 independently timestamped moment cards backed by a public image",
+  "frames": 110,
+  "maxCardsMounted": 30,
+  "cssScrollPixels": 740515,
+  "finalScroll": 740059,
+  "averageFrameMs": 9.01,
+  "p95FrameMs": 16.7
+}

@@ -1,0 +1,51 @@
+{
+  "dataset": ".build/realblur-benchmark",
+  "photos": 200,
+  "threshold": 90,
+  "dino": true,
+  "device": "mps",
+  "descriptor_seconds": 1.3576521249487996,
+  "embedding_seconds": 2.5747119579464197,
+  "embedding_photos_per_second": 77.678592116968,
+  "candidate_seconds": 0.07337987492792308,
+  "verify_seconds": 1.7764669159660116,
+  "exhaustive_verify_seconds": 11.220225916942582,
+  "clustering_seconds": 0.0019519589841365814,
+  "regroup_median_ms": 1.7930410103872418,
+  "regroup_max_ms": 2.161957905627787,
+  "labeled_candidate": {
+    "precision": 0.9991496598639455,
+    "recall": 0.9038461538461539,
+    "false_positive_rate": 0.0001875,
+    "tp": 3525,
+    "fp": 3,
+    "false_negatives": 375
+  },
+  "candidate_vs_exhaustive": {
+    "precision": 0.7162698412698413,
+    "recall": 0.9630335365853658,
+    "false_positive_rate": 0.057941653160453806,
+    "tp": 2527,
+    "fp": 1001,
+    "false_negatives": 97
+  },
+  "final_groups": 28,
+  "final": {
+    "precision": 1.0,
+    "recall": 0.31076923076923074,
+    "false_positive_rate": 0.0,
+    "tp": 1212,
+    "fp": 0,
+    "false_negatives": 2688
+  },
+  "cache_regroup_inferences": 0,
+  "cache_regroup_structural_comparisons": 0,
+  "minimum_variant_scores": {},
+  "realblur_aligned_pairs": {
+    "pairs": 100,
+    "candidates": 100,
+    "passed_threshold": 100,
+    "grouped": 93
+  },
+  "peak_rss_mib": 774.734375
+}

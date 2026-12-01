@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "face",
+      "name": "MediaPipe Face Landmarker",
+      "revision": "float16/1",
+      "source": "https://github.com/google-ai-edge/mediapipe/issues/6355",
+      "license": "Apache-2.0",
+      "optional": false,
+      "files": [
+        {
+          "name": "face_landmarker.task",
+          "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+          "bytes": 3758596,
+          "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+        }
+      ]
+    },
+    {
+      "id": "dino",
+      "name": "DINOv2 Small",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "source": "https://huggingface.co/facebook/dinov2-small/tree/ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "license": "Apache-2.0",
+      "optional": false,
+      "files": [
+        {
+          "name": "config.json",
+          "url": "https://huggingface.co/facebook/dinov2-small/resolve/ed25f3a31f01632728cabb09d1542f84ab7b0056/config.json",
+          "bytes": 547,
+          "sha256": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "url": "https://huggingface.co/facebook/dinov2-small/resolve/ed25f3a31f01632728cabb09d1542f84ab7b0056/preprocessor_config.json",
+          "bytes": 436,
+          "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+        },
+        {
+          "name": "model.safetensors",
+          "url": "https://huggingface.co/facebook/dinov2-small/resolve/ed25f3a31f01632728cabb09d1542f84ab7b0056/model.safetensors",
+          "bytes": 88249960,
+          "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "name": "NIMA Technical",
+      "revision": "dceaf7c2d218bc6e80b21d6e147e3b56a21b7f31",
+      "source": "https://github.com/idealo/image-quality-assessment/tree/dceaf7c2d218bc6e80b21d6e147e3b56a21b7f31",
+      "license": "Apache-2.0",
+      "optional": false,
+      "files": [
+        {
+          "name": "weights_mobilenet_technical_0.11.hdf5",
+          "url": "https://raw.githubusercontent.com/idealo/image-quality-assessment/dceaf7c2d218bc6e80b21d6e147e3b56a21b7f31/models/MobileNet/weights_mobilenet_technical_0.11.hdf5",
+          "bytes": 13174216,
+          "sha256": "78c8bb95098fd27695de4147465f4fd504d0ca5e11699a487534854b5aeb3036"
+        }
+      ]
+    },
+    {
+      "id": "aesthetic",
+      "name": "NIMA Aesthetic",
+      "revision": "dceaf7c2d218bc6e80b21d6e147e3b56a21b7f31",
+      "source": "https://github.com/idealo/image-quality-assessment/tree/dceaf7c2d218bc6e80b21d6e147e3b56a21b7f31",
+      "license": "Apache-2.0",
+      "optional": false,
+      "files": [
+        {
+          "name": "weights_mobilenet_aesthetic_0.07.hdf5",
+          "url": "https://raw.githubusercontent.com/idealo/image-quality-assessment/dceaf7c2d218bc6e80b21d6e147e3b56a21b7f31/models/MobileNet/weights_mobilenet_aesthetic_0.07.hdf5",
+          "bytes": 13174216,
+          "sha256": "e563ad91b3d47410e45f7238f07ab8f6abd1bd0c4b18a4b0af9c681a21a91cb2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cpu": {
+    "median_ms": 14.73,
+    "p95_ms": 16.4,
+    "min_cpu_cosine": null,
+    "pictures": 2,
+    "timed_samples": 20
+  },
+  "mps": {
+    "median_ms": 6.26,
+    "p95_ms": 6.5,
+    "min_cpu_cosine": 0.9999999,
+    "pictures": 2,
+    "timed_samples": 20
+  }
+}

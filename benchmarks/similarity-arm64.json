@@ -1,0 +1,64 @@
+{
+  "dataset": ".build/public-fixtures",
+  "photos": 24,
+  "threshold": 90,
+  "dino": true,
+  "device": "mps",
+  "descriptor_seconds": 0.06566916697192937,
+  "embedding_seconds": 0.42588925000745803,
+  "embedding_photos_per_second": 56.352678541615504,
+  "candidate_seconds": 0.0009103750344365835,
+  "verify_seconds": 0.02724391594529152,
+  "exhaustive_verify_seconds": 0.18822587502654642,
+  "clustering_seconds": 6.89999433234334e-05,
+  "regroup_median_ms": 0.02762500662356615,
+  "regroup_max_ms": 0.03641692455857992,
+  "labeled_candidate": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "tp": 60,
+    "fp": 0,
+    "false_negatives": 0
+  },
+  "candidate_vs_exhaustive": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "tp": 60,
+    "fp": 0,
+    "false_negatives": 0
+  },
+  "final_groups": 4,
+  "final": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "tp": 60,
+    "fp": 0,
+    "false_negatives": 0
+  },
+  "cache_regroup_inferences": 0,
+  "cache_regroup_structural_comparisons": 0,
+  "minimum_variant_scores": {
+    "minor movement": 97.38,
+    "resized": 99.5,
+    "blur": 96.96,
+    "compression": 98.99,
+    "exposure": 99.68
+  },
+  "synthetic_index_scale": {
+    "photos": 10000,
+    "seconds": 7.941221334040165,
+    "candidates": 54657,
+    "metrics": {
+      "precision": 0.1829408858883583,
+      "recall": 1.0,
+      "false_positive_rate": 0.0008934280105346001,
+      "tp": 9999,
+      "fp": 44658,
+      "false_negatives": 0
+    }
+  },
+  "peak_rss_mib": 557.328125
+}

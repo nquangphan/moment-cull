@@ -1,0 +1,10 @@
+{
+  "photos": 10000,
+  "readyMilliseconds": 982,
+  "mountedCards": 36,
+  "finalScroll": 587432.5,
+  "frameP95Milliseconds": 17.6,
+  "thresholdFixturePhotos": 7,
+  "regroupMilliseconds": 293,
+  "platform": "Apple M4 Pro, 24 GB, macOS 26.5.2"
+}
