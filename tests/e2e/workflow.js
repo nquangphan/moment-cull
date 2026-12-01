@@ -28,6 +28,14 @@ async page => {
   await page.getByRole('button',{name:'Hoàn tác trong thư viện'}).click();
   await page.getByText('3 khoảnh khắc',{exact:true}).waitFor();
   await page.locator('.moment-card').first().click();
+  const momentMode=page.getByLabel('Chế độ khoảnh khắc');
+  assert.equal(await momentMode.inputValue(),'groups');
+  await page.getByRole('region',{name:'Ảnh tương tự'}).waitFor();
+  await momentMode.selectOption('time');
+  await page.getByRole('button',{name:'Về danh sách khoảnh khắc'}).click();
+  await page.locator('.moment-card').first().click();
+  assert.equal(await momentMode.inputValue(),'groups');
+  await momentMode.selectOption('time');
   await page.getByRole('button',{name:'portrait-02.jpg'}).click();
   await page.getByRole('button',{name:'Tách tại ảnh đã chọn'}).click();
   await page.getByRole('button',{name:'Về danh sách khoảnh khắc'}).click();

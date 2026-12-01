@@ -19,6 +19,7 @@ const EMPTY:MomentList={items:[],stats:{photos:0,errors:0,missing:0,trashed:0},t
 const NAV=[['moments',Grid2X2],['photos',Picture],['similar',Layers],['duplicates',Archive],['bad',ScanLine],['review',CircleAlert],['rejected',X],
  ['reject_center',Layers],['errors',TriangleAlert],['trash',Archive]] as const;
 const REJECT_FILTERS:Filter[]=['reject_center','possible_blur','blurry','review','rejected','kept'];
+const DEFAULT_MOMENT_MODE='groups';
 const PHOTO_FILTERS:Filter[]=['all','good','bad','needs_review','sharp','possible_blur','blurry','review','unscanned','rejected','kept','error'];
 function useDebounce<T>(value:T,ms:number) {
   const [result,setResult]=useState(value);
@@ -33,7 +34,7 @@ export function App() {
   const [sid,setSid]=useState<string>();
   const [view,setView]=useState<View>('moments');
   const [mid,setMid]=useState<string>();
-  const [momentMode,setMomentMode]=useState<'time'|'groups'|'ungrouped'|'blurry'|'best'>('time');
+  const [momentMode,setMomentMode]=useState<'time'|'groups'|'ungrouped'|'blurry'|'best'>(DEFAULT_MOMENT_MODE);
   const [similarQuery,setSimilarQuery]=useState<string>();
   const [scopeIds,setScopeIds]=useState<string[]>([]);
   const [similarCounts,setSimilarCounts]=useState<Partial<Record<'visual'|'exact',{groups:number;photos:number}>>>({});
@@ -128,7 +129,7 @@ export function App() {
   useEffect(()=>{
     if(sid){localStorage.setItem('momentcull.session',sid);setJobs([]);}
     setJob(undefined);setExportIds([]);setHideBad(false);setSelected([]);setMomentSelected([]);setFocused(undefined);setViewer([]);setMoments(EMPTY);
-    setView('moments');setMid(undefined);setMomentMode('time');setSimilarQuery(undefined);setScopeIds([]);setSimilarCounts({});setFilter(undefined);setSort('time');anchor.current=undefined;setGap(active?.grouping_gap||settings.gap);
+    setView('moments');setMid(undefined);setMomentMode(DEFAULT_MOMENT_MODE);setSimilarQuery(undefined);setScopeIds([]);setSimilarCounts({});setFilter(undefined);setSort('time');anchor.current=undefined;setGap(active?.grouping_gap||settings.gap);
   },[sid]);
   useEffect(()=>{
     if(!sid)return;
@@ -207,7 +208,7 @@ export function App() {
   },[sid,viewer,revision,run,similarityView]);
   const focusedMoment=moments.items.find(x=>x.id===(mid||momentSelected[0]));
   const navigate=(next:View,moment?:string)=> {
-    setScopeIds(selected);setSimilarQuery(undefined);setMomentMode('time');setView(next);setMid(moment);setFilter(undefined);setReason('');setSelected([]);setFocused(undefined);
+    setScopeIds(selected);setSimilarQuery(undefined);setMomentMode(DEFAULT_MOMENT_MODE);setView(next);setMid(moment);setFilter(undefined);setReason('');setSelected([]);setFocused(undefined);
     setMomentSelected([]);setJump(undefined);anchor.current=undefined;
     setSort(next==='blurry'?'softest':'time');
   };
